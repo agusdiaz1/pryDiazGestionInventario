@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pryDiazGestionInventario", "pryDiazGestionInventario\pryDiazGestionInventario.csproj", "{702925A7-2D8A-42D9-9887-1E8218241AE1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{702925A7-2D8A-42D9-9887-1E8218241AE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{702925A7-2D8A-42D9-9887-1E8218241AE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{702925A7-2D8A-42D9-9887-1E8218241AE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{702925A7-2D8A-42D9-9887-1E8218241AE1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0FE030B4-3516-4882-905E-B4C81E82F4BC}
+	EndGlobalSection
+EndGlobal
