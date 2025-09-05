@@ -13,15 +13,13 @@ namespace pryDiazGestionInventario
     public class conexionBD
     {
         OleDbConnection coneccionBaseDatos;
-        public string nombreBaseDeDatos;
+        //public string nombreBaseDeDatos;
 
         public conexionBD()
         {
-            string rutaBD = Application.StartupPath + "\\productos.accdb";
-            coneccionBaseDatos = new OleDbConnection(
-                "Provider=Microsoft.ACE.OLEDB.12.0;Data Source=" + rutaBD
-            );
-            nombreBaseDeDatos = rutaBD;
+             coneccionBaseDatos = new OleDbConnection("Provider=Microsoft.ACE.OLEDB.12.0 ;Data Source= ../../../BD/productos.accdb");
+
+            //nombreBaseDeDatos 
         }
 
         public void ConectarBD()
@@ -31,7 +29,7 @@ namespace pryDiazGestionInventario
                 if (coneccionBaseDatos.State != ConnectionState.Open)
                 {
                     coneccionBaseDatos.Open();
-                    MessageBox.Show("Conectado a " + nombreBaseDeDatos);
+                    MessageBox.Show("Conectado a " + coneccionBaseDatos);
                     coneccionBaseDatos.Close();
                 }
             }
