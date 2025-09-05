@@ -12,9 +12,11 @@ namespace pryDiazGestionInventario
 {
     public partial class frmPrincipal : Form
     {
+        conexionBD conexion = new conexionBD();
         public frmPrincipal()
         {
             InitializeComponent();
+            conexion.ConectarBD();
         }
 
         private void agregarModificarYEliminarProductosToolStripMenuItem_Click(object sender, EventArgs e)

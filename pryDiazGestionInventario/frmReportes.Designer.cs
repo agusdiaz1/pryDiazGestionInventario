@@ -61,6 +61,7 @@
             this.Controls.Add(this.chrReportes);
             this.Name = "frmReportes";
             this.Text = "frmReportes";
+            this.Load += new System.EventHandler(this.frmReportes_Load);
             ((System.ComponentModel.ISupportInitialize)(this.chrReportes)).EndInit();
             this.ResumeLayout(false);
 

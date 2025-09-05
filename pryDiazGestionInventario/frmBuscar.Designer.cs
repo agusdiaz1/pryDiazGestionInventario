@@ -33,18 +33,20 @@
             this.txtBuscar = new System.Windows.Forms.TextBox();
             this.lblTitulo = new System.Windows.Forms.Label();
             this.dgvProductos = new System.Windows.Forms.DataGridView();
+            this.btnActualizarLista = new System.Windows.Forms.Button();
             this.panelProductos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvProductos)).BeginInit();
             this.SuspendLayout();
             // 
             // panelProductos
             // 
+            this.panelProductos.Controls.Add(this.btnActualizarLista);
             this.panelProductos.Controls.Add(this.btnBuscar);
             this.panelProductos.Controls.Add(this.txtBuscar);
             this.panelProductos.Controls.Add(this.lblTitulo);
             this.panelProductos.Location = new System.Drawing.Point(12, 12);
             this.panelProductos.Name = "panelProductos";
-            this.panelProductos.Size = new System.Drawing.Size(398, 80);
+            this.panelProductos.Size = new System.Drawing.Size(512, 80);
             this.panelProductos.TabIndex = 1;
             // 
             // btnBuscar
@@ -56,6 +58,7 @@
             this.btnBuscar.TabIndex = 13;
             this.btnBuscar.Text = "Buscar";
             this.btnBuscar.UseVisualStyleBackColor = true;
+            this.btnBuscar.Click += new System.EventHandler(this.btnBuscar_Click);
             // 
             // txtBuscar
             // 
@@ -79,15 +82,26 @@
             this.dgvProductos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvProductos.Location = new System.Drawing.Point(12, 98);
             this.dgvProductos.Name = "dgvProductos";
-            this.dgvProductos.Size = new System.Drawing.Size(398, 400);
+            this.dgvProductos.Size = new System.Drawing.Size(512, 400);
             this.dgvProductos.TabIndex = 2;
+            // 
+            // btnActualizarLista
+            // 
+            this.btnActualizarLista.Font = new System.Drawing.Font("Segoe UI", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnActualizarLista.Location = new System.Drawing.Point(397, 26);
+            this.btnActualizarLista.Name = "btnActualizarLista";
+            this.btnActualizarLista.Size = new System.Drawing.Size(103, 37);
+            this.btnActualizarLista.TabIndex = 14;
+            this.btnActualizarLista.Text = "Actualizar";
+            this.btnActualizarLista.UseVisualStyleBackColor = true;
+            this.btnActualizarLista.Click += new System.EventHandler(this.btnActualizarLista_Click);
             // 
             // frmBuscar
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.MediumSeaGreen;
-            this.ClientSize = new System.Drawing.Size(429, 510);
+            this.ClientSize = new System.Drawing.Size(539, 510);
             this.Controls.Add(this.dgvProductos);
             this.Controls.Add(this.panelProductos);
             this.Name = "frmBuscar";
@@ -106,5 +120,6 @@
         private System.Windows.Forms.TextBox txtBuscar;
         private System.Windows.Forms.Label lblTitulo;
         private System.Windows.Forms.DataGridView dgvProductos;
+        private System.Windows.Forms.Button btnActualizarLista;
     }
 }

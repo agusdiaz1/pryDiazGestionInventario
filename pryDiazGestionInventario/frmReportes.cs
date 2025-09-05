@@ -12,9 +12,22 @@ namespace pryDiazGestionInventario
 {
     public partial class frmReportes : Form
     {
+        conexionBD conexion = new conexionBD();
         public frmReportes()
         {
             InitializeComponent();
+        }
+
+        private void frmReportes_Load(object sender, EventArgs e)
+        {
+            try
+            {
+                conexion.CargarChart(chrReportes);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al cargar chart: " + ex.Message);
+            }
         }
     }
 }
